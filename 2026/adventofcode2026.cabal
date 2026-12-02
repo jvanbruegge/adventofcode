@@ -1,0 +1,28 @@
+cabal-version:      3.0
+name:               adventofcode2026
+version:            0.1.0.0
+-- synopsis:
+-- description:
+license:            BSD-3-Clause
+license-file:       LICENSE
+author:             Jan van Brügge
+maintainer:         supermanitu@gmail.com
+-- copyright:
+category:           Math
+build-type:         Simple
+
+common extensions
+    default-language: GHC2024
+
+common ghc-options
+    ghc-options: -Wall -Widentities
+
+common rts-options
+    ghc-options: -rtsopts -threaded "-with-rtsopts=-N"
+
+library
+    import:           extensions
+    import:           ghc-options
+    exposed-modules:  D01
+    build-depends:    base ^>= 4.22.0.0
+    hs-source-dirs:   src
